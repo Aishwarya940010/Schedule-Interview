@@ -1,0 +1,21 @@
+document.getElementById("interviewForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let date = document.getElementById("date").value;
+    let time = document.getElementById("time").value;
+
+    let table = document.getElementById("tableBody");
+
+    let row = table.insertRow();
+
+    row.insertCell(0).innerHTML = name;
+    row.insertCell(1).innerHTML = email;
+    row.insertCell(2).innerHTML = date;
+    row.insertCell(3).innerHTML = time;
+
+    document.getElementById("interviewForm").reset();
+
+});
